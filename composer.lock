@@ -4,26 +4,31 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3c34ffe8e2c8d6e5308a3378971f7b07",
+    "content-hash": "6fd79bc0395ac5756b4ddb4bdacf9fda",
     "packages": [
         {
             "name": "psr/container",
-            "version": "1.1.2",
+            "version": "2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-fig/container.git",
-                "reference": "513e0666f7216c7459170d56df27dfcefe1689ea"
+                "reference": "c71ecc56dfe541dbd90c5360474fbc405f8d5963"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-fig/container/zipball/513e0666f7216c7459170d56df27dfcefe1689ea",
-                "reference": "513e0666f7216c7459170d56df27dfcefe1689ea",
+                "url": "https://api.github.com/repos/php-fig/container/zipball/c71ecc56dfe541dbd90c5360474fbc405f8d5963",
+                "reference": "c71ecc56dfe541dbd90c5360474fbc405f8d5963",
                 "shasum": ""
             },
             "require": {
                 "php": ">=7.4.0"
             },
             "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "2.0.x-dev"
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Psr\\Container\\": "src/"
@@ -50,9 +55,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-fig/container/issues",
-                "source": "https://github.com/php-fig/container/tree/1.1.2"
+                "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:50:12+00:00"
+            "time": "2021-11-05T16:47:00+00:00"
         },
         {
             "name": "ulrichsg/getopt-php",
@@ -107,52 +112,60 @@
         },
         {
             "name": "websk/php-cache",
-            "version": "2.2.3",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/websk/php-cache.git",
-                "reference": "d2a05d6a748eae2874d76c266467d13073eb8163"
+                "reference": "bcf6dbc854e598eb9163b8e6613a312af5b4c347"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/websk/php-cache/zipball/d2a05d6a748eae2874d76c266467d13073eb8163",
-                "reference": "d2a05d6a748eae2874d76c266467d13073eb8163",
+                "url": "https://api.github.com/repos/websk/php-cache/zipball/bcf6dbc854e598eb9163b8e6613a312af5b4c347",
+                "reference": "bcf6dbc854e598eb9163b8e6613a312af5b4c347",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.3",
-                "psr/container": "^1.0"
+                "psr/container": "^1.1 || ^2.0"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.5"
             },
             "suggest": {
-                "ext-memcache": "*",
-                "ext-memcached": "*",
-                "predis/predis": "1.*"
+                "ext-memcache": "Required to use the Memcache cache engine",
+                "ext-memcached": "Required to use the Memcached cache engine",
+                "predis/predis": "Required to use the Redis cache engine; tested with ^3.7"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "": "src/"
+                    "WebSK\\": "src/WebSK/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Cache abstraction with optional Memcache, Memcached, and Redis backends",
             "support": {
                 "issues": "https://github.com/websk/php-cache/issues",
-                "source": "https://github.com/websk/php-cache/tree/2.2.3"
+                "source": "https://github.com/websk/php-cache/tree/3.0.0"
             },
-            "time": "2025-02-09T10:12:49+00:00"
+            "time": "2026-10-10T06:00:48+00:00"
         },
         {
             "name": "websk/php-db",
-            "version": "2.1.0",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/websk/php-db.git",
-                "reference": "4d867ad132ddde644c5e40e7cf5797153be846b6"
+                "reference": "d91d8bdb83e0f55d9ee14ebc23f989f09d1bfbe3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/websk/php-db/zipball/4d867ad132ddde644c5e40e7cf5797153be846b6",
-                "reference": "4d867ad132ddde644c5e40e7cf5797153be846b6",
+                "url": "https://api.github.com/repos/websk/php-db/zipball/d91d8bdb83e0f55d9ee14ebc23f989f09d1bfbe3",
+                "reference": "d91d8bdb83e0f55d9ee14ebc23f989f09d1bfbe3",
                 "shasum": ""
             },
             "require": {
@@ -160,22 +173,29 @@
                 "php": "^8.3",
                 "ulrichsg/getopt-php": "^v4.0.4"
             },
+            "require-dev": {
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.5"
+            },
             "bin": [
                 "bin/websk_db_migration.php"
             ],
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "": "src/"
+                    "WebSK\\": "src/WebSK/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
-            "description": "DB Service",
+            "license": [
+                "MIT"
+            ],
+            "description": "DB Service library",
             "support": {
                 "issues": "https://github.com/websk/php-db/issues",
-                "source": "https://github.com/websk/php-db/tree/2.1.0"
+                "source": "https://github.com/websk/php-db/tree/3.0.0"
             },
-            "time": "2025-03-25T05:30:14+00:00"
+            "time": "2026-10-10T13:30:50+00:00"
         }
     ],
     "packages-dev": [],
@@ -189,5 +209,5 @@
         "ext-pdo": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
